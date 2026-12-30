@@ -1,0 +1,19 @@
+=== DEBUG BUAT RELASI / PARALEL CO 26L0290050 (2026-12-24 08:56:36) ===
+
+--- action ---
+fetch_lainnya
+
+--- tujuan ---
+CABANG
+
+--- mode_paralel ---
+
+
+--- pelaksana_target ---
+EDP
+
+--- server_aktif ---
+172.24.16.110:8080/coweb4
+
+--- server_status ---
+WHITELIST

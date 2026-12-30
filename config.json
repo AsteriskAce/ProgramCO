@@ -1,0 +1,186 @@
+{
+    "tab1": "http://172.24.18.235/coweb1/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab2": "http://172.24.18.235/coweb2/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab3": "http://172.24.18.235/coweb3/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab4": "http://172.24.18.235/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab5": "http://172.24.18.236:8080/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab6": "http://172.24.18.236:8080/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab7": "http://172.24.18.236:8080/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab8": "http://172.24.16.28:8080/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab9": "http://172.24.16.110:8080/coweb1/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab10": "http://172.24.18.235/coweb1/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "auto_skip_detik": 180,
+    "auto_prodmast": false,
+    "filter_toko_g": false,
+    "vip_keywords": "aktual kas",
+    "target_keywords": "pjr",
+    "auto_resolved": true,
+    "auto_res_menit": "5",
+    "auto_res_detik": "0",
+    "auto_res_template": "D. prodmast belum update karena file prodmast tidak ada di toko dan kirim ulang prodmast dan transfer prodmast sampai selesai.",
+    "ar_prodmast_aktif": false,
+    "ar_prodmast_menit": "",
+    "ar_prodmast_detik": "0",
+    "ar_prodmast_template": "D. prodmast belum update karean file prodmast tidak ada di toko dan kirim ulang prodmast dan transfer prodmast sampai selesai.",
+    "ar_vip_aktif": false,
+    "ar_vip_menit": "2",
+    "ar_vip_detik": "0",
+    "ar_vip_template": "P. program posmain anak tidak bisa di buka karena mapping terputus dan program tidak update, mapping ulang dan copy program dari backoff induk.",
+    "ar_biasa_aktif": false,
+    "ar_biasa_menit": "2",
+    "ar_biasa_detik": "0",
+    "ar_biasa_template": "",
+    "vip_negatives": "induk,01,cash,payment,",
+    "target_negatives": "kkso,aktiva",
+    "tab11": "http://172.24.18.235/coweb1/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab12": "http://172.24.18.235/coweb2/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab13": "http://172.24.16.28:8080/coweb1/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab14": "http://172.24.16.28:8080/coweb2/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab15": "http://172.24.16.110:8080/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab16": "http://172.24.18.235/coweb1/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab17": "http://172.24.18.235/coweb2/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab18": "http://172.24.18.235/coweb3/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab19": "http://172.24.18.235/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab20": "http://172.24.18.235/coweb1/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "auto_vip": false,
+    "auto_biasa": false,
+    "custom_targets": [
+        {
+            "aktif": false,
+            "nama": "prodmast",
+            "keywords": "prodmast",
+            "negatives": "",
+            "ar_aktif": false,
+            "menit": "0",
+            "detik": "30",
+            "template": "P.promo belum update. tunggu kami kirim ulang prodmast"
+        }
+    ],
+    "limit_bot_aktif": true,
+    "limit_bot_target": 5,
+    "tab21": "http://172.24.16.110:8080/coweb2/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab22": "http://172.24.16.110:8080/coweb3/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "tab23": "http://172.24.16.110:8080/coweb4/complaint/info_complaint_inbound.xhtml?destination=0&status=1",
+    "sql_port": "3306",
+    "reg3_password": "enc:v1:w0JP8uO7t12z2c8OLvwyo8-if57KVYv9RV7YNtKGWm839p6Qujg=",
+    "reg3_ket_by_tugas": {
+        "KOMPUTER INDUK MATI": "komputer indu mati, start replikasi"
+    },
+    "reg3_nik": "2015205103",
+    "rage_solusi_field": "P.promo prodmast belum update. tunggu untuk kami kirim ulang prodmast",
+    "rage_auto_isi": true,
+    "sync_folder_d": "D:\\dana",
+    "sync_folder_v": "V:\\dana",
+    "saved_login_profiles": [
+        {
+            "id": "2015205103",
+            "nik": "2015205103",
+            "pass": ""
+        },
+        {
+            "id": "v",
+            "nik": "2015291882",
+            "pass": "enc:v1:M30ws17WSu4UaFRirYLMYhQSy2DAfwe579Tf3VReQHrb5Ba8uFPdow=="
+        },
+        {
+            "id": "ridho",
+            "nik": "2015582848",
+            "pass": "enc:v1:xxX7CE51LBjbcutdgXmOKWl5PVUjLnbjmpq18l0XzwtZilaYpG22q54="
+        },
+        {
+            "id": "d",
+            "nik": "2015205103",
+            "pass": "enc:v1:0JdgaFF5ZBknK2aOGJDcxvsNobLegjVRQcbLCfgvr87-qmstsyCEK4w="
+        },
+        {
+            "id": "w",
+            "nik": "2015631579",
+            "pass": "enc:v1:NSagIWUA7qK6pQtVKeWQNIYe3QPTgsMCyLQEfA0hsjV5BsyCRiDKSMkPTgczjA=="
+        },
+        {
+            "id": "ace",
+            "nik": "2015223121",
+            "pass": "enc:v1:CUaG1Zt2ZomHFBJvnI13sTfm3ZUYZ1yB0VRifKhf338MRDABqgSoPA=="
+        }
+    ],
+    "timeout_ekstrak_detik": 30,
+    "antre_per_ip": false,
+    "urut_umur_terkecil": false,
+    "max_pages_open": 15,
+    "polling_preset": "cepat",
+    "link_auto_failover": true,
+    "link_blacklist_fail_threshold": 2,
+    "link_blacklist_ttl": 150,
+    "auto_release_open_aktif": true,
+    "auto_release_scans": 3,
+    "auto_release_detik": 5.0,
+    "disabled_nodes": [
+        3,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+    ],
+    "smart_assistant_path": "",
+    "sql_button_aktif": false,
+    "cabang_rules_relasi": {
+        "G089": {
+            "mode": "block",
+            "target": ""
+        },
+        "G143": {
+            "mode": "block",
+            "target": ""
+        },
+        "G241": {
+            "mode": "block",
+            "target": ""
+        },
+        "G242": {
+            "mode": "redirect",
+            "target": "G290"
+        },
+        "G260": {
+            "mode": "block",
+            "target": ""
+        }
+    },
+    "cabang_rules_paralel": {
+        "G089": {
+            "mode": "redirect",
+            "target": "G801"
+        },
+        "G143": {
+            "mode": "redirect",
+            "target": "G165"
+        },
+        "G241": {
+            "mode": "redirect",
+            "target": "G290"
+        },
+        "G242": {
+            "mode": "redirect",
+            "target": "G290"
+        },
+        "G260": {
+            "mode": "redirect",
+            "target": "G029"
+        }
+    },
+    "ui_theme": "dark",
+    "notif_popup_aktif": false,
+    "animasi_kartu_aktif": false,
+    "mode_notepad_aktif": true,
+    "stealth_custom_text": "DELETE FROM dbl.program_setting"
+}
